@@ -3,48 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Why Boring Technology Wins in Production — Nikhil Sapkota</title>
-  <meta name="description" content="A practical look at software architecture, choosing reliable tools over hype, and building systems that stay easy to maintain by Nikhil Sapkota." />
-  <meta name="author" content="Nikhil Sapkota" />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://yourdomain.com/blog.html" />
-
-  <!-- Open Graph / Social SEO -->
-  <meta property="og:type" content="article" />
-  <meta property="og:title" content="Why Boring Technology Wins in Production — Nikhil Sapkota" />
-  <meta property="og:description" content="A practical look at software architecture, choosing reliable tools over hype, and building systems that stay easy to maintain." />
-  <meta property="og:site_name" content="Nikhil Sapkota" />
-  <meta property="article:author" content="Nikhil Sapkota" />
-  <meta property="article:published_time" content="2026-12-18" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:creator" content="@NikhilSapkota50" />
-  <meta name="twitter:title" content="Why Boring Technology Wins in Production — Nikhil Sapkota" />
-  <meta name="twitter:description" content="A practical look at software architecture, choosing reliable tools over hype, and building systems that stay easy to maintain." />
-
-  <!-- Structured Data (JSON-LD) for Search Engines -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "Why Boring Technology Wins in Production",
-    "description": "A practical look at software architecture, choosing reliable tools over hype, and building systems that stay easy to maintain.",
-    "author": {
-      "@type": "Person",
-      "name": "Nikhil Sapkota",
-      "url": "https://github.com/Nikhil-Sapkota"
-    },
-    "datePublished": "2026-12-18",
-    "dateModified": "2026-12-18",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://yourdomain.com/blog.html"
-    }
-  }
-  </script>
-
-  <link rel="icon" type="image/png" href="4-beyond.svg">
+  <title>Blog — Nikhil Sapkota</title>
+  <meta name="description" content="Writings on software development, systems, and engineering craft by Nikhil Sapkota." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23111'/><text x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-size='18' fill='%23ccc' font-family='serif'>R</text></svg>" />
   <link rel="stylesheet" href="assets/css/style.css" />
   <style>
     /* Blog-specific additions */
@@ -91,7 +52,6 @@
       letter-spacing: 0.1em;
       text-transform: uppercase;
       margin-bottom: 0.5rem;
-      display: block;
     }
     .blog-card-title {
       font-size: var(--fs-lg);
@@ -123,67 +83,12 @@
       gap: 0.7rem;
       color: var(--text-primary);
     }
-
-    /* Full article inline view for SEO & direct reading */
-    .featured-article {
-      margin-top: 3rem;
-      padding-top: 3rem;
-      border-top: 1px solid var(--border);
-      max-width: 68ch;
-    }
-    .featured-article header {
-      margin-bottom: 2rem;
-    }
-    .featured-article h2 {
-      font-size: var(--fs-xl);
-      font-weight: 700;
-      color: var(--text-primary);
-      letter-spacing: -0.02em;
-      margin-bottom: 0.5rem;
-      line-height: 1.25;
-    }
-    .featured-article h3 {
-      font-size: var(--fs-lg);
-      font-weight: 600;
-      color: var(--text-primary);
-      margin: 2rem 0 0.75rem;
-      letter-spacing: -0.01em;
-    }
-    .featured-article p,
-    .featured-article li {
-      font-size: var(--fs-base);
-      color: var(--text-secondary);
-      line-height: 1.85;
-      font-weight: 300;
-      margin-bottom: 1rem;
-    }
-    .featured-article ul {
-      padding-left: 1.25rem;
-      margin-bottom: 1.25rem;
-    }
-    .featured-article strong {
-      color: var(--text-primary);
-      font-weight: 500;
-    }
-    .featured-article em {
-      color: var(--text-primary);
-      font-style: italic;
-    }
-    .featured-article blockquote {
-      border-left: 2px solid var(--text-muted);
-      padding-left: 1rem;
-      margin: 1.5rem 0;
-      color: var(--text-muted);
-      font-style: italic;
-    }
-
     /* Blog post modal */
     #blog-modal {
       position: fixed;
       inset: 0;
       z-index: 9800;
       background: rgba(0, 0, 0, 0.85);
-      -webkit-backdrop-filter: blur(12px);
       backdrop-filter: blur(12px);
       display: flex;
       align-items: flex-start;
@@ -250,6 +155,12 @@
     }
     .blog-modal-body p { margin-bottom: 1rem; }
     .blog-modal-body em { color: var(--text-primary); font-style: italic; }
+    .empty-state {
+      text-align: center;
+      padding: 4rem 0;
+      color: var(--text-muted);
+      font-size: var(--fs-sm);
+    }
   </style>
 </head>
 <body class="loading">
@@ -269,51 +180,12 @@
       <p>Thoughts on systems, software, and the craft of building.</p>
     </div>
 
-    <!-- Index list -->
     <div class="blog-grid reveal-stagger" id="blog-grid">
-      <a class="blog-card reveal" href="#why-boring-technology-wins" data-slug="why-boring-technology-wins" aria-label="Why Boring Technology Wins in Production">
-        <time class="blog-card-date" datetime="2026-12-18">December 18, 2026</time>
-        <div class="blog-card-title">Why Boring Technology Wins in Production</div>
-        <p class="blog-card-excerpt">Every new framework promises to save time. Yet the systems that survive, scale, and let engineers sleep at night are almost always built on proven, predictable foundations.</p>
-        <div class="blog-card-arrow">Read more →</div>
-      </a>
+      <div class="empty-state">Loading posts…</div>
     </div>
-
-    <!-- Full Article (Directly in HTML for SEO) -->
-    <article class="featured-article reveal" id="why-boring-technology-wins">
-      <header>
-        <time class="blog-card-date" datetime="2026-12-18">December 18, 2026 · 4 min read</time>
-        <h2>Why Boring Technology Wins in Production</h2>
-      </header>
-
-      <p>When starting a new software project, it is tempting to reach for the newest framework, database, or runtime making the rounds on developer feeds. Novelty feels like progress. But once an application hits production and real users depend on it, the definition of progress changes completely.</p>
-
-      <p>In production, the best technology is rarely the most exciting one. It is the one whose failure modes you already understand.</p>
-
-      <h3>The Hidden Cost of Novelty</h3>
-      <p>Every unfamiliar tool introduces what you might call <em>operational unknowns</em>. When something breaks at 2:00 AM, you do not just need to fix your business logic—you have to debug the framework's edge cases, search sparse documentation, and hope someone else has hit the same issue before.</p>
-
-      <ul>
-        <li><strong>Ecosystem maturity:</strong> Well-established stacks have battle-tested libraries, clear security patterns, and years of community troubleshooting.</li>
-        <li><strong>Hiring and onboarding:</strong> Choosing familiar tools means future collaborators can contribute on day one instead of spending weeks learning bespoke abstractions.</li>
-        <li><strong>Longevity:</strong> Hype cycles move fast, but maintenance lasts for years. Boring tools tend to evolve steadily instead of forcing painful rewrites.</li>
-      </ul>
-
-      <h3>Spending Your Innovation Tokens Wisely</h3>
-      <p>That does not mean you should never experiment. The key is to be deliberate about <em>where</em> you take technical risks. If your core product is doing something genuinely unique, spend your complexity budget there—not on reinventing authentication, routing, or data storage.</p>
-
-      <blockquote>
-        "Optimize for readability and debuggability first. You will spend far more time reading and fixing code than writing it."
-      </blockquote>
-
-      <p>For most web applications, a relational database, clean server-rendered HTML, minimal JavaScript, and straightforward deployment pipelines will take you much further than a sprawling distributed architecture. You can always add complexity later when real bottlenecks demand it.</p>
-
-      <h3>The Craft of Keeping It Simple</h3>
-      <p>Good engineering is not about how many moving parts you can wire together. It is about how many moving parts you can leave out while still solving the problem reliably. Build on solid ground, keep your architecture small enough to hold in your head, and save the cleverness for the problems that actually matter.</p>
-    </article>
   </main>
 
-  <!-- Blog Post Modal (kept for future dynamic posts) -->
+  <!-- Blog Post Modal -->
   <div id="blog-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="blog-modal-inner">
       <button class="blog-modal-close" id="modal-close" aria-label="Close">
@@ -355,7 +227,232 @@
   <script>
     document.getElementById('footer-year').textContent = new Date().getFullYear();
 
-    // Modal close handlers
+    function escHtml(str) {
+      return String(str)
+        .replace(/&/g,'&amp;').replace(/</g,'&lt;')
+        .replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+    }
+
+    function formatDate(str) {
+      const d = new Date(str);
+      return d.toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' });
+    }
+
+    // ---------- Hardcoded blog posts ----------
+    const POSTS = [
+      {
+        slug: 'boring-technology-wins',
+        title: 'Why Boring Technology Usually Wins',
+        created_at: '2026-12-10',
+        excerpt: 'The most reliable systems are rarely built on the newest tools. Here is why choosing boring technology is a competitive advantage.',
+        body: `<p>Every engineering team has felt the pull of the shiny new framework. It promises speed, elegance, and a better developer experience. But production systems are not judged on elegance. They are judged on uptime, debuggability, and how quickly a new hire can understand them.</p>
+<p>Dan McKinley's idea of <em>innovation tokens</em> still holds: you only get a few chances to take a risk on unproven technology. Spend them on the things that make your product unique, not on your database or your job queue.</p>
+<p>Boring tools like PostgreSQL, Linux, and plain HTTP have well-known failure modes. When something breaks at 3 AM, the answer is already on the internet. That predictability is worth far more than a benchmark win.</p>
+<p>This is not an argument against learning new things. Experiment on side projects, in prototypes, and in isolated services. Just be honest about the cost of carrying novelty into the parts of your system that must not fail.</p>`
+      },
+      {
+        slug: 'writing-code-for-humans',
+        title: 'Write Code for the Next Reader, Not the Compiler',
+        created_at: '2026-11-28',
+        excerpt: 'Code is read far more often than it is written. Small habits that make your code easier to understand six months from now.',
+        body: `<p>A compiler will accept almost anything that is syntactically valid. Your teammates will not. The real audience of your code is the person who opens the file six months from now, often you, with no memory of why you did it that way.</p>
+<p>Start with names. A good name removes the need for a comment. <em>calculateInvoiceTotal</em> beats <em>doStuff</em> every time. If you struggle to name a function, it is often doing too many things.</p>
+<p>Prefer small functions with one clear purpose, early returns over deep nesting, and comments that explain <em>why</em> rather than <em>what</em>. The code already says what it does; only you can say why it does it that way.</p>
+<p>Finally, delete code aggressively. Dead code is a trap for future readers. Version control remembers everything, so you do not have to.</p>`
+      },
+      {
+        slug: 'ai-pair-programming-reality',
+        title: 'AI Pair Programming: Hype, Reality, and Habits That Work',
+        created_at: '2026-11-15',
+        excerpt: 'AI coding assistants are now part of many workflows. What they are great at, where they fail, and how to stay in control.',
+        body: `<p>AI assistants have changed how many of us write software. They are excellent at boilerplate, test scaffolding, translating between languages, and explaining unfamiliar code. They are much weaker at understanding your system's hidden constraints.</p>
+<p>The biggest risk is not wrong code, it is <em>plausible</em> code. Output that compiles and looks reasonable can still contain subtle bugs or security holes. Treat generated code like a pull request from a fast but inexperienced colleague: review it carefully.</p>
+<p>Habits that help: give the assistant clear context, ask for small changes instead of whole rewrites, run the tests yourself, and never paste in secrets. Most importantly, keep understanding what you ship. If you cannot explain a piece of code, you do not own it yet.</p>`
+      },
+      {
+        slug: 'database-indexes-explained',
+        title: 'Database Indexes: The Single Biggest Performance Lever',
+        created_at: '2026-11-02',
+        excerpt: 'A practical look at how indexes work, when they help, and when they quietly make things worse.',
+        body: `<p>When a query is slow, the answer is an index more often than any other fix. An index is a separate data structure, usually a B-tree, that lets the database jump to matching rows instead of scanning the whole table.</p>
+<p>Order matters in composite indexes. An index on <em>(user_id, created_at)</em> can serve queries filtering by user and sorting by date, but it is far less useful if you only filter by date. Design indexes around your actual query patterns.</p>
+<p>Indexes are not free. Every insert and update must maintain them, and they consume memory and disk. Too many indexes slow down writes. Use your database's <em>EXPLAIN</em> output to see what is really happening, measure before and after, and remove indexes that are never used.</p>`
+      },
+      {
+        slug: 'microservices-vs-monolith',
+        title: 'Monolith First: A Defense of the Boring Architecture',
+        created_at: '2026-10-19',
+        excerpt: 'Microservices solve real problems, but most teams adopt them years too early. Why a well-structured monolith is usually the right start.',
+        body: `<p>Microservices became popular because large companies hit genuine scaling limits in both traffic and organization size. Many small teams copied the architecture without having those problems, and inherited all of the costs: network failures, distributed tracing, versioning, and deployment complexity.</p>
+<p>A modular monolith gives you most of the benefits. Keep clear boundaries between modules, avoid reaching into each other's data, and communicate through well-defined interfaces. If a boundary proves valuable, extracting it into a service later is straightforward.</p>
+<p>The question to ask is not "is this modern?" but "what problem does this solve for us today?" If you cannot name the problem, you probably do not need the solution yet.</p>`
+      },
+      {
+        slug: 'git-habits-that-save-time',
+        title: 'Git Habits That Quietly Save You Hours',
+        created_at: '2026-10-05',
+        excerpt: 'Small, boring Git practices that make history readable, reviews faster, and mistakes easy to undo.',
+        body: `<p>Git is a tool most developers use daily but rarely study. A few habits make a large difference. First, commit small and often. Small commits are easier to review, easier to revert, and make <em>git bisect</em> actually useful.</p>
+<p>Write commit messages for your future self. A short summary line in the imperative mood, followed by a body explaining <em>why</em> the change was made, turns your history into documentation.</p>
+<p>Learn <em>git reflog</em>. It is the safety net that records where your branch pointers have been, so even a botched rebase or an accidental reset is usually recoverable. Once you know it exists, Git becomes far less scary.</p>`
+      },
+      {
+        slug: 'observability-not-monitoring',
+        title: 'Observability Is More Than Dashboards',
+        created_at: '2026-09-21',
+        excerpt: 'Logs, metrics, and traces each answer different questions. How to build systems you can actually understand in production.',
+        body: `<p>Monitoring tells you that something is wrong. Observability helps you understand <em>why</em>. The difference matters when a failure is one you did not predict and no pre-built dashboard covers it.</p>
+<p>Metrics give you cheap, aggregated numbers over time: request rates, error rates, latency percentiles. Logs give you detailed events with context. Traces follow a single request across services so you can see where the time went. You usually need all three.</p>
+<p>The most valuable habit is structured logging with consistent fields such as request ID, user ID, and service name. When everything is searchable and correlated, debugging shifts from guesswork to investigation. Instrument your code while you write it, not after the first outage.</p>`
+      },
+      {
+        slug: 'security-basics-every-developer',
+        title: 'Security Basics Every Developer Should Know',
+        created_at: '2026-09-08',
+        excerpt: 'You do not need to be a security expert to avoid the most common vulnerabilities. A practical checklist.',
+        body: `<p>Most real-world breaches exploit basic mistakes, not exotic attacks. Knowing a handful of fundamentals prevents the majority of them.</p>
+<p>Never trust user input. Use parameterized queries to avoid SQL injection, and escape output to prevent cross-site scripting. Store passwords with a slow, salted hash such as bcrypt or Argon2, never in plain text or with a fast hash.</p>
+<p>Keep secrets out of source control, use environment variables or a secrets manager, and rotate keys when they leak. Apply the principle of least privilege: every service, user, and token should have only the access it needs. Finally, keep dependencies updated, because an old library is a known vulnerability waiting to be used.</p>`
+      },
+      {
+        slug: 'learning-in-public',
+        title: 'Why Learning in Public Accelerates Your Career',
+        created_at: '2026-08-25',
+        excerpt: 'Sharing what you are learning, mistakes included, builds skill, reputation, and opportunity faster than working in silence.',
+        body: `<p>Writing about what you learn forces clarity. If you cannot explain a concept simply, you do not understand it well enough yet. Blog posts, open-source commits, and small demos are all ways of turning half-formed knowledge into solid understanding.</p>
+<p>It also builds a trail of evidence. A public portfolio of projects and writing tells employers far more than a list of keywords on a résumé. It shows how you think, how you communicate, and how you improve over time.</p>
+<p>You do not need to be an expert. Documenting the journey of a beginner is often more helpful to other beginners than an expert's polished tutorial. Share the problem, what you tried, and what finally worked.</p>`
+      },
+      {
+        slug: 'cloud-cost-awareness',
+        title: 'Cloud Cost Is an Engineering Problem',
+        created_at: '2026-08-11',
+        excerpt: 'The cloud makes it easy to build and easy to overspend. How engineers can take ownership of cost without slowing down.',
+        body: `<p>The cloud turned infrastructure into an API call, which also turned overspending into an API call. Idle instances, oversized databases, forgotten test environments, and chatty cross-region traffic quietly add up.</p>
+<p>Cost should be a design input, like latency or reliability. Tag resources by team and project, set budgets and alerts, and review the bill regularly. Visibility comes first, because you cannot optimize what you cannot see.</p>
+<p>Common wins include right-sizing instances, using autoscaling, moving cold data to cheaper storage tiers, and shutting down non-production environments outside working hours. Often the cheapest request is the one you never make, so caching and batching matter too.</p>`
+      },
+      {
+        slug: 'rust-for-everyday-developers',
+        title: 'Rust for Everyday Developers: Is It Worth It?',
+        created_at: '2026-07-29',
+        excerpt: 'Rust has a reputation for being hard. What it actually teaches you, and where it is the right tool.',
+        body: `<p>Rust is famous for its steep learning curve, mostly because of ownership and the borrow checker. These rules feel restrictive at first, but they exist to eliminate entire classes of bugs: use-after-free, data races, and null pointer errors.</p>
+<p>Even if you never ship Rust in production, learning it improves how you write other languages. You start to think carefully about who owns data, how long it lives, and who can change it.</p>
+<p>Rust shines in systems programming, command-line tools, WebAssembly, and performance-sensitive services. For a typical CRUD web app, a higher-level language may still be more productive. Choose the tool that fits the problem, not the one that wins arguments online.</p>`
+      },
+      {
+        slug: 'api-design-principles',
+        title: 'Designing APIs People Actually Enjoy Using',
+        created_at: '2026-07-14',
+        excerpt: 'Good APIs are predictable, consistent, and hard to misuse. Principles that apply to REST, GraphQL, and libraries alike.',
+        body: `<p>An API is a user interface for developers, and it deserves the same care as a visual one. The best APIs are predictable: once you learn one endpoint, you can guess how the others work.</p>
+<p>Be consistent with naming, error formats, pagination, and status codes. Return helpful error messages that say what went wrong and how to fix it. Version your API from day one, because breaking clients is expensive and trust is slow to rebuild.</p>
+<p>Make the safe path the easy path. Use sensible defaults, validate input strictly, and make operations idempotent where possible so that retries do not cause duplicate side effects. Good documentation with real examples is part of the API, not an afterthought.</p>`
+      },
+      {
+        slug: 'testing-pyramid-pragmatism',
+        title: 'A Pragmatic Approach to Testing',
+        created_at: '2026-06-30',
+        excerpt: 'You do not need 100% coverage. You need confidence. How to decide what to test and at which level.',
+        body: `<p>Tests exist to give you confidence that changes will not break things. Coverage numbers are a rough proxy at best, and chasing 100% often produces brittle tests that verify implementation details rather than behavior.</p>
+<p>The testing pyramid is still a useful guide. Many fast unit tests cover core logic, a moderate number of integration tests verify that components work together, and a few end-to-end tests cover the most critical user journeys.</p>
+<p>Test behavior, not internals. Focus on the code that is complex, business-critical, or has broken before. And when a bug is found in production, write a failing test first, then fix it. That way the bug can never quietly return.</p>`
+      },
+      {
+        slug: 'remote-work-engineering-teams',
+        title: 'What Makes Remote Engineering Teams Work',
+        created_at: '2026-06-16',
+        excerpt: 'Remote and hybrid work are now standard in tech. The practices that separate thriving distributed teams from struggling ones.',
+        body: `<p>Remote work did not break engineering teams; unclear communication did. Distributed teams succeed when they write things down. Decisions, designs, and context live in documents and tickets, not in hallway conversations that half the team missed.</p>
+<p>Asynchronous communication is the default. That means clear messages with enough context to act on, thoughtful code review comments, and meetings reserved for discussion that genuinely needs real-time interaction.</p>
+<p>Trust and outcomes matter more than hours online. Set clear goals, make progress visible, and still invest in human connection. A virtual coffee chat will not fix a bad process, but a team that knows each other debugs misunderstandings far faster.</p>`
+      },
+      {
+        slug: 'docker-and-containers-mental-model',
+        title: 'A Simple Mental Model for Docker and Containers',
+        created_at: '2026-06-02',
+        excerpt: 'Containers are not tiny virtual machines. Understanding what they really are makes them far easier to use well.',
+        body: `<p>A container is not a lightweight virtual machine. It is a normal process on the host that the Linux kernel isolates using namespaces and limits using cgroups. It shares the host kernel, which is why containers start in milliseconds.</p>
+<p>An image is a read-only template made of layers, and a container is a running instance of it. Because layers are cached, ordering your Dockerfile matters: put rarely changing steps, like installing dependencies, before frequently changing ones, like copying source code.</p>
+<p>Keep images small, run as a non-root user, and keep one main process per container. Treat containers as disposable: anything that must survive belongs in a volume or an external service, never inside the container itself.</p>`
+      },
+      {
+        slug: 'tech-career-fundamentals-over-frameworks',
+        title: 'Fundamentals Outlast Frameworks',
+        created_at: '2026-05-19',
+        excerpt: 'Frameworks come and go every few years. The skills that keep paying off are the ones underneath them.',
+        body: `<p>The front-end world alone has seen a long parade of dominant libraries. Engineers who only learned the framework of the moment had to start over each time. Those who understood the platform underneath adapted quickly.</p>
+<p>Invest in fundamentals: data structures, networking, operating systems, databases, and how browsers work. Learn how HTTP, DNS, and TLS actually behave. These ideas change slowly, and every new tool is built on top of them.</p>
+<p>That does not mean ignoring frameworks. Use them to be productive. But when you learn one, ask what problem it solves and how it works underneath. That habit turns every new technology into a variation on something you already know.</p>`
+      },
+      {
+        slug: 'burnout-and-sustainable-engineering',
+        title: 'Burnout and the Case for Sustainable Pace',
+        created_at: '2026-05-05',
+        excerpt: 'The tech industry glorifies hustle, but great software is built by rested people. Notes on working sustainably over the long run.',
+        body: `<p>Tech culture often celebrates long hours and constant availability. But creative, careful problem solving suffers when people are exhausted. Tired engineers write more bugs, review less carefully, and make worse decisions.</p>
+<p>Sustainable pace is a practical strategy, not a luxury. Protect focused time, take real breaks, and set boundaries around on-call and after-hours work. Teams that plan realistically ship more reliably than teams that sprint constantly.</p>
+<p>Careers are long. Curiosity is your most valuable asset, and it needs rest to survive. If you are feeling drained, treat it as a signal worth listening to, and talk to someone about it early rather than late.</p>`
+      }
+    ];
+
+    async function loadBlogs() {
+      const grid = document.getElementById('blog-grid');
+      try {
+        const data = { success: true, data: POSTS.slice().sort((a, b) => new Date(b.created_at) - new Date(a.created_at)) };
+        if (!data.data.length) {
+          grid.innerHTML = '<div class="empty-state">No posts yet. Check back soon.</div>';
+          return;
+        }
+        grid.innerHTML = data.data.map(post => `
+          <a class="blog-card reveal" href="#" data-slug="${escHtml(post.slug)}" aria-label="${escHtml(post.title)}">
+            <div class="blog-card-date">${formatDate(post.created_at)}</div>
+            <div class="blog-card-title">${escHtml(post.title)}</div>
+            <p class="blog-card-excerpt">${escHtml(post.excerpt || '')}</p>
+            <div class="blog-card-arrow">Read more →</div>
+          </a>
+        `).join('');
+
+        // Re-observe after inject
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // Card click
+        grid.querySelectorAll('.blog-card').forEach(card => {
+          card.addEventListener('click', async (e) => {
+            e.preventDefault();
+            const slug = card.dataset.slug;
+            openPost(slug);
+          });
+        });
+      } catch {
+        grid.innerHTML = '<div class="empty-state">Could not load posts.</div>';
+      }
+    }
+
+    async function openPost(slug) {
+      const modal = document.getElementById('blog-modal');
+      const title = document.getElementById('modal-title');
+      const date  = document.getElementById('modal-date');
+      const body  = document.getElementById('modal-body');
+
+      title.textContent = 'Loading…';
+      body.innerHTML = '';
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+
+      try {
+        const post = POSTS.find(p => p.slug === slug);
+        if (!post) throw new Error('not found');
+        title.textContent = post.title;
+        date.textContent  = formatDate(post.created_at);
+        body.innerHTML    = post.body;
+        document.getElementById('blog-modal').scrollTop = 0;
+      } catch {
+        body.innerHTML = '<p>Could not load this post.</p>';
+      }
+    }
+
     document.getElementById('modal-close').addEventListener('click', () => {
       document.getElementById('blog-modal').classList.remove('open');
       document.body.style.overflow = '';
@@ -368,6 +465,7 @@
       }
     });
 
+    // Escape key
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         document.getElementById('blog-modal').classList.remove('open');
@@ -400,6 +498,8 @@
         document.getElementById('nav-island').classList.add('visible');
       }, 1400);
     });
+
+    loadBlogs();
   </script>
   <script src="assets/js/cursor.js"></script>
 </body>
