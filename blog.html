@@ -3,8 +3,47 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Blog — Nikhil Sapkota</title>
-  <meta name="description" content="Writings on software development, systems, and engineering craft by Nikhil Sapkota." />
+  <title>Why Boring Technology Wins in Production — Nikhil Sapkota</title>
+  <meta name="description" content="A practical look at software architecture, choosing reliable tools over hype, and building systems that stay easy to maintain by Nikhil Sapkota." />
+  <meta name="author" content="Nikhil Sapkota" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://yourdomain.com/blog.html" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Why Boring Technology Wins in Production — Nikhil Sapkota" />
+  <meta property="og:description" content="A practical look at software architecture, choosing reliable tools over hype, and building systems that stay easy to maintain." />
+  <meta property="og:site_name" content="Nikhil Sapkota" />
+  <meta property="article:author" content="Nikhil Sapkota" />
+  <meta property="article:published_time" content="2026-12-18" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@NikhilSapkota50" />
+  <meta name="twitter:title" content="Why Boring Technology Wins in Production — Nikhil Sapkota" />
+  <meta name="twitter:description" content="A practical look at software architecture, choosing reliable tools over hype, and building systems that stay easy to maintain." />
+
+  <!-- Structured Data (JSON-LD) for Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Why Boring Technology Wins in Production",
+    "description": "A practical look at software architecture, choosing reliable tools over hype, and building systems that stay easy to maintain.",
+    "author": {
+      "@type": "Person",
+      "name": "Nikhil Sapkota",
+      "url": "https://github.com/Nikhil-Sapkota"
+    },
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://yourdomain.com/blog.html"
+    }
+  }
+  </script>
+
   <link rel="icon" type="image/png" href="4-beyond.svg">
   <link rel="stylesheet" href="assets/css/style.css" />
   <style>
@@ -52,6 +91,7 @@
       letter-spacing: 0.1em;
       text-transform: uppercase;
       margin-bottom: 0.5rem;
+      display: block;
     }
     .blog-card-title {
       font-size: var(--fs-lg);
@@ -83,6 +123,60 @@
       gap: 0.7rem;
       color: var(--text-primary);
     }
+
+    /* Full article inline view for SEO & direct reading */
+    .featured-article {
+      margin-top: 3rem;
+      padding-top: 3rem;
+      border-top: 1px solid var(--border);
+      max-width: 68ch;
+    }
+    .featured-article header {
+      margin-bottom: 2rem;
+    }
+    .featured-article h2 {
+      font-size: var(--fs-xl);
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+      line-height: 1.25;
+    }
+    .featured-article h3 {
+      font-size: var(--fs-lg);
+      font-weight: 600;
+      color: var(--text-primary);
+      margin: 2rem 0 0.75rem;
+      letter-spacing: -0.01em;
+    }
+    .featured-article p,
+    .featured-article li {
+      font-size: var(--fs-base);
+      color: var(--text-secondary);
+      line-height: 1.85;
+      font-weight: 300;
+      margin-bottom: 1rem;
+    }
+    .featured-article ul {
+      padding-left: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+    .featured-article strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+    .featured-article em {
+      color: var(--text-primary);
+      font-style: italic;
+    }
+    .featured-article blockquote {
+      border-left: 2px solid var(--text-muted);
+      padding-left: 1rem;
+      margin: 1.5rem 0;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
     /* Blog post modal */
     #blog-modal {
       position: fixed;
@@ -156,12 +250,6 @@
     }
     .blog-modal-body p { margin-bottom: 1rem; }
     .blog-modal-body em { color: var(--text-primary); font-style: italic; }
-    .empty-state {
-      text-align: center;
-      padding: 4rem 0;
-      color: var(--text-muted);
-      font-size: var(--fs-sm);
-    }
   </style>
 </head>
 <body class="loading">
@@ -181,12 +269,51 @@
       <p>Thoughts on systems, software, and the craft of building.</p>
     </div>
 
+    <!-- Index list -->
     <div class="blog-grid reveal-stagger" id="blog-grid">
-      <div class="empty-state">Loading posts…</div>
+      <a class="blog-card reveal" href="#why-boring-technology-wins" data-slug="why-boring-technology-wins" aria-label="Why Boring Technology Wins in Production">
+        <time class="blog-card-date" datetime="2026-12-18">December 18, 2026</time>
+        <div class="blog-card-title">Why Boring Technology Wins in Production</div>
+        <p class="blog-card-excerpt">Every new framework promises to save time. Yet the systems that survive, scale, and let engineers sleep at night are almost always built on proven, predictable foundations.</p>
+        <div class="blog-card-arrow">Read more →</div>
+      </a>
     </div>
+
+    <!-- Full Article (Directly in HTML for SEO) -->
+    <article class="featured-article reveal" id="why-boring-technology-wins">
+      <header>
+        <time class="blog-card-date" datetime="2026-12-18">December 18, 2026 · 4 min read</time>
+        <h2>Why Boring Technology Wins in Production</h2>
+      </header>
+
+      <p>When starting a new software project, it is tempting to reach for the newest framework, database, or runtime making the rounds on developer feeds. Novelty feels like progress. But once an application hits production and real users depend on it, the definition of progress changes completely.</p>
+
+      <p>In production, the best technology is rarely the most exciting one. It is the one whose failure modes you already understand.</p>
+
+      <h3>The Hidden Cost of Novelty</h3>
+      <p>Every unfamiliar tool introduces what you might call <em>operational unknowns</em>. When something breaks at 2:00 AM, you do not just need to fix your business logic—you have to debug the framework's edge cases, search sparse documentation, and hope someone else has hit the same issue before.</p>
+
+      <ul>
+        <li><strong>Ecosystem maturity:</strong> Well-established stacks have battle-tested libraries, clear security patterns, and years of community troubleshooting.</li>
+        <li><strong>Hiring and onboarding:</strong> Choosing familiar tools means future collaborators can contribute on day one instead of spending weeks learning bespoke abstractions.</li>
+        <li><strong>Longevity:</strong> Hype cycles move fast, but maintenance lasts for years. Boring tools tend to evolve steadily instead of forcing painful rewrites.</li>
+      </ul>
+
+      <h3>Spending Your Innovation Tokens Wisely</h3>
+      <p>That does not mean you should never experiment. The key is to be deliberate about <em>where</em> you take technical risks. If your core product is doing something genuinely unique, spend your complexity budget there—not on reinventing authentication, routing, or data storage.</p>
+
+      <blockquote>
+        "Optimize for readability and debuggability first. You will spend far more time reading and fixing code than writing it."
+      </blockquote>
+
+      <p>For most web applications, a relational database, clean server-rendered HTML, minimal JavaScript, and straightforward deployment pipelines will take you much further than a sprawling distributed architecture. You can always add complexity later when real bottlenecks demand it.</p>
+
+      <h3>The Craft of Keeping It Simple</h3>
+      <p>Good engineering is not about how many moving parts you can wire together. It is about how many moving parts you can leave out while still solving the problem reliably. Build on solid ground, keep your architecture small enough to hold in your head, and save the cleverness for the problems that actually matter.</p>
+    </article>
   </main>
 
-  <!-- Blog Post Modal -->
+  <!-- Blog Post Modal (kept for future dynamic posts) -->
   <div id="blog-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="blog-modal-inner">
       <button class="blog-modal-close" id="modal-close" aria-label="Close">
@@ -228,75 +355,7 @@
   <script>
     document.getElementById('footer-year').textContent = new Date().getFullYear();
 
-    function escHtml(str) {
-      return String(str)
-        .replace(/&/g,'&amp;').replace(/</g,'&lt;')
-        .replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
-    }
-
-    function formatDate(str) {
-      const d = new Date(str);
-      return d.toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' });
-    }
-
-    async function loadBlogs() {
-      const grid = document.getElementById('blog-grid');
-      try {
-        const res  = await fetch('api/blog.php');
-        const data = await res.json();
-        if (!data.success || !data.data.length) {
-          grid.innerHTML = '<div class="empty-state">No posts yet. Check back soon.</div>';
-          return;
-        }
-        grid.innerHTML = data.data.map(post => `
-          <a class="blog-card reveal" href="#" data-slug="${escHtml(post.slug)}" aria-label="${escHtml(post.title)}">
-            <div class="blog-card-date">${formatDate(post.created_at)}</div>
-            <div class="blog-card-title">${escHtml(post.title)}</div>
-            <p class="blog-card-excerpt">${escHtml(post.excerpt || '')}</p>
-            <div class="blog-card-arrow">Read more →</div>
-          </a>
-        `).join('');
-
-        // Re-observe after inject
-        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-
-        // Card click
-        grid.querySelectorAll('.blog-card').forEach(card => {
-          card.addEventListener('click', async (e) => {
-            e.preventDefault();
-            const slug = card.dataset.slug;
-            openPost(slug);
-          });
-        });
-      } catch {
-        grid.innerHTML = '<div class="empty-state">Could not load posts.</div>';
-      }
-    }
-
-    async function openPost(slug) {
-      const modal = document.getElementById('blog-modal');
-      const title = document.getElementById('modal-title');
-      const date  = document.getElementById('modal-date');
-      const body  = document.getElementById('modal-body');
-
-      title.textContent = 'Loading…';
-      body.innerHTML = '';
-      modal.classList.add('open');
-      document.body.style.overflow = 'hidden';
-
-      try {
-        const res  = await fetch(`api/blog.php?slug=${encodeURIComponent(slug)}`);
-        const data = await res.json();
-        if (data.success) {
-          title.textContent = data.data.title;
-          date.textContent  = formatDate(data.data.created_at);
-          body.innerHTML    = data.data.body;
-        }
-      } catch {
-        body.innerHTML = '<p>Could not load this post.</p>';
-      }
-    }
-
+    // Modal close handlers
     document.getElementById('modal-close').addEventListener('click', () => {
       document.getElementById('blog-modal').classList.remove('open');
       document.body.style.overflow = '';
@@ -309,7 +368,6 @@
       }
     });
 
-    // Escape key
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         document.getElementById('blog-modal').classList.remove('open');
@@ -342,8 +400,6 @@
         document.getElementById('nav-island').classList.add('visible');
       }, 1400);
     });
-
-    loadBlogs();
   </script>
   <script src="assets/js/cursor.js"></script>
 </body>
