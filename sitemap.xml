@@ -1,18 +1,61 @@
+Sitemap
+ · XML
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Home / Index Page -->
   <url>
     <loc>https://nikhil.name.np/</loc>
-    <lastmod>2026-10-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-19</lastmod>
   </url>
-  
-  <!-- Blog Page -->
   <url>
-    <loc>https://nikhil.name.np/blog</loc>
+    <loc>https://nikhil.name.np/blog.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://nikhil.name.np/posts/why-boring-technology-wins.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://nikhil.name.np/posts/monolith-first-architecture.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://nikhil.name.np/posts/database-indexes-explained.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://nikhil.name.np/posts/writing-code-for-humans.html</loc>
+    <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://nikhil.name.np/posts/ai-pair-programming-reality.html</loc>
+    <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
+    <loc>https://nikhil.name.np/posts/observability-beyond-dashboards.html</loc>
+    <lastmod>2026-11-13</lastmod>
+  </url>
+  <url>
+    <loc>https://nikhil.name.np/posts/security-basics-every-developer.html</loc>
+    <lastmod>2026-11-06</lastmod>
+  </url>
+  <url>
+    <loc>https://nikhil.name.np/posts/git-habits-that-save-time.html</loc>
     <lastmod>2026-10-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nikhil.name.np/posts/api-design-principles.html</loc>
+    <lastmod>2026-10-23</lastmod>
+  </url>
+  <url>
+    <loc>https://nikhil.name.np/posts/pragmatic-testing.html</loc>
+    <lastmod>2026-10-16</lastmod>
+  </url>
+  <url>
+    <loc>https://nikhil.name.np/posts/docker-mental-model.html</loc>
+    <lastmod>2026-10-09</lastmod>
+  </url>
+  <url>
+    <loc>https://nikhil.name.np/posts/fundamentals-over-frameworks.html</loc>
+    <lastmod>2026-10-02</lastmod>
   </url>
 </urlset>
