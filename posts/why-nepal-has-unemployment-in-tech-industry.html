@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Why Nepal Has High Unemployment in the Tech Industry — Nikhil Sapkota</title>
+  <meta name="description" content="Thousands of Nepali students study IT every year, yet many struggle to find work. A look at the numbers, the causes, and what can realistically help." />
+  <meta name="author" content="Nikhil Sapkota" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://nikhil.name.np/posts/why-nepal-has-unemployment-in-tech-industry.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Why Nepal Has High Unemployment in the Tech Industry" />
+  <meta property="og:description" content="Thousands of Nepali students study IT every year, yet many struggle to find work. A look at the numbers, the causes, and what can realistically help." />
+  <meta property="og:url" content="https://nikhil.name.np/posts/why-nepal-has-unemployment-in-tech-industry.html" />
+  <meta property="og:site_name" content="Nikhil Sapkota" />
+  <meta property="article:published_time" content="2026-12-20" />
+  <meta property="article:author" content="Nikhil Sapkota" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@NikhilSapkota50" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Why Nepal Has High Unemployment in the Tech Industry",
+  "description": "Thousands of Nepali students study IT every year, yet many struggle to find work. A look at the numbers, the causes, and what can realistically help.",
+  "datePublished": "2026-12-20",
+  "dateModified": "2026-12-20",
+  "author": {
+    "@type": "Person",
+    "name": "Nikhil Sapkota",
+    "url": "https://nikhil.name.np/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://nikhil.name.np/posts/why-nepal-has-unemployment-in-tech-industry.html"
+  }
+}
+  </script>
+  <link rel="icon" type="image/png" href="../4-beyond.svg">
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <style>
+    /* Blog-specific additions */
+    .blog-hero {
+      padding-top: clamp(5rem, 12vh, 8rem);
+      margin-bottom: 3rem;
+    }
+    .blog-hero h1 {
+      font-size: var(--fs-2xl);
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.03em;
+      margin-bottom: 0.5rem;
+      opacity: 0;
+      transform: translateY(14px);
+      animation: fadeUp var(--dur-slow) var(--ease) 1.2s forwards;
+    }
+    .blog-hero p {
+      font-size: var(--fs-base);
+      color: var(--text-muted);
+      font-weight: 300;
+      opacity: 0;
+      transform: translateY(14px);
+      animation: fadeUp var(--dur-slow) var(--ease) 1.4s forwards;
+    }
+    .blog-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+    .blog-card {
+      display: block;
+      padding: 1.75rem 0;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      transition: background var(--dur-fast) var(--ease);
+      text-decoration: none;
+      color: inherit;
+    }
+    .blog-card:last-child { border-bottom: none; }
+    .blog-card-date {
+      font-size: var(--fs-xs);
+      color: var(--text-muted);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+    .blog-card-title {
+      font-size: var(--fs-lg);
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.5rem;
+      transition: color var(--dur-fast) var(--ease);
+    }
+    .blog-card:hover .blog-card-title {
+      color: var(--text-accent);
+    }
+    .blog-card-excerpt {
+      font-size: var(--fs-sm);
+      color: var(--text-secondary);
+      font-weight: 300;
+      line-height: 1.7;
+    }
+    .blog-card-arrow {
+      margin-top: 0.75rem;
+      font-size: var(--fs-xs);
+      color: var(--text-muted);
+      letter-spacing: 0.1em;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: gap var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+    }
+    .blog-card:hover .blog-card-arrow {
+      gap: 0.7rem;
+      color: var(--text-primary);
+    }
+    /* Blog post modal */
+    #blog-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 9800;
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(12px);
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 4rem 2rem 4rem;
+      overflow-y: auto;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity var(--dur-base) var(--ease),
+                  visibility var(--dur-base) var(--ease);
+    }
+    #blog-modal.open {
+      opacity: 1;
+      visibility: visible;
+    }
+    .blog-modal-inner {
+      background: #0d0d0d;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      max-width: 680px;
+      width: 100%;
+      padding: 2.5rem;
+      transform: translateY(20px);
+      transition: transform var(--dur-base) var(--ease);
+    }
+    #blog-modal.open .blog-modal-inner {
+      transform: translateY(0);
+    }
+    .blog-modal-close {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: var(--fs-xs);
+      color: var(--text-muted);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-family: var(--font);
+      margin-bottom: 1.5rem;
+      transition: color var(--dur-fast) var(--ease);
+    }
+    .blog-modal-close:hover { color: var(--text-primary); }
+    .blog-modal-title {
+      font-size: var(--fs-xl);
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+    .blog-modal-date {
+      font-size: var(--fs-xs);
+      color: var(--text-muted);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+    .blog-modal-body {
+      font-size: var(--fs-base);
+      color: var(--text-secondary);
+      line-height: 1.85;
+      font-weight: 300;
+    }
+    .blog-modal-body p { margin-bottom: 1rem; }
+    .blog-modal-body em { color: var(--text-primary); font-style: italic; }
+    .empty-state {
+      text-align: center;
+      padding: 4rem 0;
+      color: var(--text-muted);
+      font-size: var(--fs-sm);
+    }
+  
+    /* ── Articles ── */
+    .blog-card-date { display: block; }
+    .blog-card { position: relative; transition: padding-left var(--dur-base) var(--ease); }
+    .blog-card::before { content: ""; position: absolute; left: 0; top: 1.75rem; bottom: 1.75rem; width: 2px; background: var(--text-primary); transform: scaleY(0); transform-origin: top; transition: transform var(--dur-base) var(--ease); }
+    .blog-card:hover { padding-left: 1rem; }
+    .blog-card:hover::before { transform: scaleY(1); }
+    .blog-card-arrow .arrow { display: inline-block; transition: transform var(--dur-fast) var(--ease); }
+    .blog-card:hover .arrow { transform: translateX(4px); }
+    .featured-article { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid var(--border); max-width: 68ch; scroll-margin-top: 2rem; }
+    .featured-article header { margin-bottom: 2rem; }
+    .featured-article h2 { font-size: var(--fs-xl); font-weight: 700; color: var(--text-primary); letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 0.5rem; }
+    .featured-article h3 { position: relative; display: inline-block; font-size: var(--fs-lg); font-weight: 600; color: var(--text-primary); margin: 2rem 0 0.75rem; letter-spacing: -0.01em; }
+    .featured-article h3::after { content: ""; position: absolute; left: 0; bottom: -4px; height: 1px; width: 100%; background: var(--text-muted); transform: scaleX(0); transform-origin: left; transition: transform 0.9s var(--ease) 0.3s; }
+    .featured-article.visible h3::after { transform: scaleX(1); }
+    .featured-article p, .featured-article li { font-size: var(--fs-base); color: var(--text-secondary); line-height: 1.85; font-weight: 300; margin-bottom: 1rem; }
+    .featured-article ul { padding-left: 1.25rem; margin-bottom: 1.25rem; }
+    .featured-article strong { color: var(--text-primary); font-weight: 500; }
+    .featured-article em { color: var(--text-primary); font-style: italic; }
+    .featured-article blockquote { position: relative; padding-left: 1.1rem; margin: 1.5rem 0; color: var(--text-muted); font-style: italic; line-height: 1.7; }
+    .featured-article blockquote::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: var(--text-muted); transform: scaleY(0); transform-origin: top; transition: transform 0.8s var(--ease) 0.2s; }
+    .featured-article.visible blockquote::before { transform: scaleY(1); }
+    .featured-article li { opacity: 0; transform: translateX(-10px); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); }
+    .featured-article.visible li { opacity: 1; transform: none; }
+    .featured-article li:nth-child(2) { transition-delay: 0.12s; }
+    .featured-article li:nth-child(3) { transition-delay: 0.24s; }
+    .to-top { display: inline-block; margin-top: 1rem; font-size: var(--fs-xs); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); text-decoration: none; transition: color var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease); }
+    .to-top:hover { color: var(--text-primary); transform: translateY(-3px); }
+    #read-progress { position: fixed; top: 0; left: 0; height: 2px; width: 100%; background: var(--text-primary); transform: scaleX(0); transform-origin: left; z-index: 9900; pointer-events: none; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .featured-article li, .featured-article h3::after, .featured-article blockquote::before { transition: none; opacity: 1; transform: none; }
+    }
+
+    .featured-article p a, .featured-article li a { color: var(--text-primary); text-underline-offset: 3px; }
+    .post-page .featured-article { margin-top: 0; border-top: none; padding-top: 0; }
+    .featured-article h1 { font-size: var(--fs-xl); font-weight: 700; color: var(--text-primary); letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 0.5rem; }
+    .related { max-width: 68ch; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+    .related h2 { font-size: var(--fs-sm); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); font-weight: 500; margin-bottom: 0.75rem; }
+    .related a { display: block; padding: 0.4rem 0; color: var(--text-secondary); text-decoration: none; transition: color var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease); }
+    .related a:hover { color: var(--text-primary); transform: translateX(4px); }
+  </style>
+</head>
+<body class="loading post-page" id="top">
+  <div id="read-progress" aria-hidden="true"></div>
+  <div id="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
+  <div id="bg-pattern" aria-hidden="true"></div>
+  <div id="page-loader" role="status"><span class="loader-name">Blog</span><div class="loader-bar"></div></div>
+  <main>
+    <div class="blog-hero"><p><a href="../blog.html">← All posts</a></p></div>
+    <article class="featured-article reveal" id="why-nepal-has-unemployment-in-tech-industry" itemscope itemtype="https://schema.org/BlogPosting">
+      <header>
+        <time class="blog-card-date" datetime="2026-12-20" itemprop="datePublished">December 20, 2026 · 3 min read</time>
+        <h1 itemprop="headline">Why Nepal Has High Unemployment in the Tech Industry</h1>
+      </header>
+      <div itemprop="articleBody">
+        <p>Walk through Kathmandu or Lalitpur and you will meet people with IT diplomas and computer science degrees who are still looking for their first job. At the same time, companies say they cannot find enough skilled developers. How can both be true? This post combines published figures with my own analysis of why.</p>
+        <h3>What the Numbers Say</h3>
+        <p>Nepal's headline numbers depend on who is measuring. The World Bank's modeled estimate puts youth unemployment (ages 15 to 24) at about 20.6% for 2025, which Reuters described as the highest in South and Southeast Asia. The government's own figures, discussed at a January 2026 report launch, gave 12.7% for youth unemployment, and the Finance Minister called it a serious challenge. The National Planning Commission has also said the rate is above 19%.</p>
+        <ul><li><strong>Different methods:</strong> Modeled estimates and national surveys define and count differently, so they rarely match.</li><li><strong>Old data:</strong> The last full labour force survey is several years old, and a new nationwide survey is reportedly running until March 2027.</li><li><strong>No tech-only figure:</strong> I could not find a reliable official unemployment rate for the IT sector alone, so what follows is analysis, not a statistic.</li></ul>
+        <h3>Reason 1: A Gap Between Classrooms and Companies</h3>
+        <p>Many courses still lean on theory and outdated tools. Employers want people who can use Git, build a working project, read other people's code, and communicate clearly. A graduate with good marks but no portfolio looks risky to a hiring manager.</p>
+        <h3>Reason 2: Too Many Beginners, Too Few Junior Roles</h3>
+        <p>Every year, a large group of new graduates competes for a small number of entry-level openings. Many job posts ask for two or three years of experience, which creates a trap: you cannot get experience without a job. Automation of simple tasks with AI tools may also be reducing the routine work that juniors once used to learn.</p>
+        <h3>Reason 3: A Small Domestic Market</h3>
+        <p>Nepal's local software market is limited, and many companies depend on outsourcing and foreign clients. Work can disappear when a contract ends, and salaries are often lower than what the same skills earn abroad. Local businesses that could use software, such as shops, clinics, and schools, often have not yet digitized.</p>
+        <h3>Reason 4: Unemployment and Shortage at the Same Time</h3>
+        <p>Reports in the Nepali press describe a labour market caught between jobless workers and unfilled roles. The mismatch is about skills and trust, not only numbers. Companies hire cautiously, while many of the strongest graduates leave for study or work overseas, which weakens the local talent pool further.</p>
+        <h3>Reason 5: Thin Support for New Builders</h3>
+        <p>Internships are scarce and often unpaid. Affordable internet, reliable power, startup funding, and mentoring are uneven outside the main cities. Without these, talented people struggle to turn skills into products or income.</p>
+        <h3>What Can Realistically Help</h3>
+        <ul><li><strong>Students:</strong> Build and publish real projects, contribute to open source, learn one stack deeply, and practice English and communication. A public portfolio often counts for more than a certificate.</li><li><strong>Colleges:</strong> Update the curriculum, invite practitioners to teach, and make industry projects part of the course.</li><li><strong>Companies:</strong> Offer paid internships and structured junior programs, and judge candidates by what they can do.</li><li><strong>Government and the ecosystem:</strong> Support remote-work exports, startup funding, and the infrastructure that makes both possible.</li></ul>
+        <h3>A Closing Thought</h3>
+        <p>The problem is real, but it is not hopeless. Remote work lets a developer in Nepal serve clients anywhere, and the tools to learn are mostly free. Treat the first year as a period of building proof of skill. When the new labour survey is published, we will have better numbers to judge how big the problem really is.</p>
+        <h3>Sources</h3>
+        <ul><li><a href="https://fred.stlouisfed.org/series/SLUEM1524ZSNPL" rel="noopener" target="_blank">World Bank youth unemployment series, via FRED</a></li><li><a href="https://www.aol.com/articles/job-nepals-election-promises-dont-040320030.html" rel="noopener" target="_blank">Reuters report on Nepal's youth jobs crisis</a></li><li><a href="https://ceslam.org/?p=29997" rel="noopener" target="_blank">CESLAM report on youth unemployment (Jan 2026)</a></li><li><a href="https://kathmandupost.com/national/2026/08/12/ilo-links-youth-joblessness-in-nepal-to-growing-political-frustration" rel="noopener" target="_blank">Kathmandu Post on ILO youth employment report</a></li><li><a href="https://www.necojobs.com.np/blogs/career-tips/nepal-job-market-trends" rel="noopener" target="_blank">NecoJobs on Nepal job market trends 2026</a></li></ul>
+      </div>
+      <a class="to-top" href="../blog.html">← All posts</a>
+    </article>
+    <nav class="related" aria-label="Related posts"><h2>Keep reading</h2><a href="tech-trends-2027-gartner-report.html">Gartner’s Top Tech Trends for 2027: What Developers Should Know</a><a href="why-boring-technology-wins.html">Why Boring Technology Wins in Production</a><a href="quantum-error-correction-goes-live.html">Quantum Computing in December 2026: Error Correction Goes Live</a></nav>
+  </main>
+<footer>
+    <p>← <a href="../index.html">Back to portfolio</a> &nbsp;·&nbsp; Nikhil Sapkota &copy; <span id="footer-year"></span></p>
+  </footer>
+
+  <nav id="nav-island" aria-label="Site navigation">
+    <a href="https://x.com/NikhilSapkota50" target="_blank" rel="noopener"
+       class="nav-item" data-tooltip="Twitter" aria-label="Twitter" data-social="twitter">
+      <svg class="nav-icon" viewBox="0 0 24 24"><path d="M4 4l16 16M4 20L20 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <span class="nav-label">X</span>
+    </a>
+    <a href="https://github.com/Nikhil-Sapkota" target="_blank" rel="noopener"
+       class="nav-item" data-tooltip="GitHub" aria-label="GitHub" data-social="github">
+      <svg class="nav-icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+      <span class="nav-label">GitHub</span>
+    </a>
+    <div class="nav-separator"></div>
+    <a href="../index.html" class="nav-item" data-tooltip="Portfolio" aria-label="Portfolio">
+      <svg class="nav-icon" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke="currentColor" stroke-width="1.5" fill="none"/><polyline points="9 22 9 12 15 12 15 22" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+      <span class="nav-label">Home</span>
+    </a>
+    <div class="nav-separator"></div>
+    <button id="contrast-toggle" aria-label="Toggle contrast" data-tooltip="Contrast">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18V3z" fill="currentColor" stroke="none"/></svg>
+      <span class="nav-label" style="font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;">Theme</span>
+    </button>
+  </nav>
+
+    <script>
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+    // Scroll reveal
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.reveal, .reveal-stagger').forEach(el => revealObserver.observe(el));
+
+    // Reading progress bar
+    const bar = document.getElementById('read-progress');
+    function updateBar() {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.transform = 'scaleX(' + (h > 0 ? Math.min(window.scrollY / h, 1) : 0) + ')';
+    }
+    window.addEventListener('scroll', updateBar, { passive: true });
+    updateBar();
+
+    // Contrast toggle
+    const contrastBtn = document.getElementById('contrast-toggle');
+    try { if (localStorage.getItem('portfolio-contrast') === 'light') document.body.classList.add('contrast-light'); } catch (e) {}
+    contrastBtn.addEventListener('click', () => {
+      document.body.classList.toggle('contrast-light');
+      try { localStorage.setItem('portfolio-contrast', document.body.classList.contains('contrast-light') ? 'light' : 'dark'); } catch (e) {}
+    });
+
+    // Nav island show
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        document.getElementById('page-loader').classList.add('hidden');
+        document.body.classList.remove('loading');
+        document.getElementById('nav-island').classList.add('visible');
+      }, 1400);
+    });
+  </script>
+  <script src="../assets/js/cursor.js"></script>
+</body>
+</html>
